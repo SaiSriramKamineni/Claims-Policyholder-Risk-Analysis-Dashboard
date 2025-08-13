@@ -128,6 +128,20 @@ These slicers dynamically update the entire dashboard for focused analysis.
 
 ---
 
+
+## Screenshots
+
+
+<img width="1119" height="629" alt="Screenshot 2025-08-13 033608" src="https://github.com/user-attachments/assets/a4183290-636c-41bd-92e3-6d634118b5f7" />
+
+<img width="1118" height="626" alt="Screenshot 2025-08-13 033554" src="https://github.com/user-attachments/assets/fff08d18-c84b-47a8-ae0a-8ddc94a487da" />
+
+<img width="1128" height="633" alt="Screenshot 2025-08-13 033734" src="https://github.com/user-attachments/assets/f73e17fc-af40-4a15-8a5c-813b8a5cd2b5" />
+
+
+
+---
+
 ## ⚙️ How to Use
 
 1. **Select Filters** – Choose a region, policy type, or demographic filter to drill down into claims data.
@@ -160,5 +174,6 @@ These slicers dynamically update the entire dashboard for focused analysis.
 * **Dataset**: Synthetic insurance data
 * **Author**: Sai Sriram Kamineni
 * **Last Updated**: August 2025
+
 
 
